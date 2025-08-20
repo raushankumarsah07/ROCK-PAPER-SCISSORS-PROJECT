@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rock-Paper-Scissors project</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <section id="RPS-game">
+      <h1>˚Welcome to Rock, Paper & Scissors Game˚</h1>
+      <div class="score-board">
+        <div class="user">
+          <p id="user-score">0</p>
+          <h3>YOU</h3>
+        </div>
+        <div class="comp">
+          <p id="comp-score">0</p>
+          <h3>COMPUTER</h3>
+        </div>
+      </div>
+      <div class="choice-box">
+        <div class="choice" id="rock">
+          <img src="./rock.png" alt="rock image" />
+          <p>Rock</p>
+        </div>
+        <div class="choice" id="paper">
+          <img src="./paper.png" alt="paper image" />
+          <p>Paper</p>
+        </div>
+        <div class="choice" id="scissors">
+          <img src="./scissors.png" alt="scissors" />
+          <p>Scissors</p>
+        </div>
+      </div>
+      <div class="msg-container">
+        <p id="msg">Play your move.</p>
+      </div>
+      <button id="reset-btn">Reset game</button>
+    </section>
+    <script src="./index.js"></script>
+  </body>
+</html>
